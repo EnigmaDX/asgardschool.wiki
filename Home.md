@@ -8,7 +8,7 @@ There is also the parent and staff login page at the bottom of the homepage. Thi
 
 These pages help us achieve the following functionalities:</br>
 
-Registering new students to the school
-Managing Students' grades
-Curating Students' health and nutritional data
+Registering new students to the school</br>
+Managing Students' grades</br>
+Curating Students' health and nutritional data</br>
 Maintaining a school events calendar.
