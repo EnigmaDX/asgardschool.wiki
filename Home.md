@@ -6,7 +6,7 @@ There is a link that goes to the admissions homepage, one that goes to the event
 
 There is also the parent and staff login page at the bottom of the homepage. This login page leads the parent to view their child's information, and staff to view and edit students' information depending on their level of access.
 
-These pages help us achieve the following functionalities:
+These pages help us achieve the following functionalities:</br>
 
 Registering new students to the school
 Managing Students' grades
