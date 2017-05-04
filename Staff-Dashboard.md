@@ -1,4 +1,4 @@
-The Staff Dashboard page is opened after a staff member (in this case, a teacher) logs in with the valid username and password. In this page the user has a list of options to choose from:
+* The Staff Dashboard page is opened after a staff member (in this case, a teacher) logs in with the valid username and password. In this page the user has a list of options to choose from:
 
 ## 1. Profile:
 The user can view all personal details with this option including username, gender, level (2 for a teacher, 1 for admin), profile picture, and other relevant details. The user has the option to edit his/her personal data and change the password as well
